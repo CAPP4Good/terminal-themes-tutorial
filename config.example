@@ -1,0 +1,32 @@
+# Example Ghostty config for the Terminal Glow-Up tutorial.
+# Copy what you want into ~/.config/ghostty/config.
+# Lines that start with # are comments. Ghostty ignores them.
+# After saving, reload with Ghostty > Reload Configuration (Cmd + Shift + ,).
+
+# --- Shell ---
+# Open fish instead of zsh (from James's talk).
+# On an Intel Mac the path is /usr/local/bin/fish. Run `which fish` to check yours.
+command = /opt/homebrew/bin/fish
+
+# --- Colors ---
+# A built-in theme (see `ghostty +list-themes`) or one of your own in ~/.config/ghostty/themes/
+theme = harbor
+
+# Or follow your Mac's light and dark mode:
+# theme = light:Catppuccin Latte,dark:Catppuccin Mocha
+
+# --- Font ---
+# JetBrains Mono comes with Ghostty. See all available fonts with `ghostty +list-fonts`.
+font-family = JetBrains Mono
+font-size = 15
+
+# --- Optional extras ---
+# Space between the text and the window edge, in pixels.
+# window-padding-x = 12
+# window-padding-y = 12
+
+# A slightly see-through window (1 is solid).
+# background-opacity = 0.95
+
+# A visual effect such as CRT scanlines. Download a .glsl shader first.
+# custom-shader = ~/.config/ghostty/shaders/crt.glsl

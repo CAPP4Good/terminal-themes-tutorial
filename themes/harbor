@@ -1,0 +1,27 @@
+# harbor: an example theme for the Terminal Glow-Up tutorial.
+# Copy this file to ~/.config/ghostty/themes/harbor
+# and set `theme = harbor` in ~/.config/ghostty/config.
+
+background = #10161D
+foreground = #C5CDD6
+cursor-color = #E5C07B
+selection-background = #2A3A4A
+selection-foreground = #F2F5F8
+
+# The 16-color palette. Programs ask for a slot number, Ghostty answers with this color.
+palette = 0=#10161D
+palette = 1=#E06C75
+palette = 2=#7FC8A9
+palette = 3=#E5C07B
+palette = 4=#61AFEF
+palette = 5=#C49BE0
+palette = 6=#56C2C9
+palette = 7=#C5CDD6
+palette = 8=#5A6878
+palette = 9=#F08A92
+palette = 10=#9FDCC1
+palette = 11=#F0D49A
+palette = 12=#8CC6F5
+palette = 13=#D7B8EE
+palette = 14=#7FD8DE
+palette = 15=#F2F5F8
